@@ -248,11 +248,9 @@
       audio.src = cfg.src;
       audio.volume = target;
       $("#music-label").textContent = cfg.title || "our song";
-      audio.addEventListener("error", () => {
-        available = false;
-        toggle.hidden = true;
-        console.warn("Musik tidak ditemukan:", cfg.src);
-      });
+     audio.addEventListener("error", () => {
+  console.warn("Musik gagal dimuat:", cfg.src, audio.error);
+});
       audio.addEventListener("play", () => setUI(true));
       audio.addEventListener("pause", () => setUI(false));
     }
