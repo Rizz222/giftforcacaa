@@ -1,6 +1,6 @@
 # A Little World Made for caca ♡
 
-Website hadiah ulang tahun ke-21 untuk aacaa. Dibuat dengan HTML, CSS, dan JavaScript biasa: tanpa framework, tanpa npm, tanpa build process.
+Website hadiah ulang tahun ke-20 untuk cacaa. Dibuat dengan HTML, CSS, dan JavaScript biasa: tanpa framework, tanpa npm, tanpa build process.
 
 ## Struktur folder
 
