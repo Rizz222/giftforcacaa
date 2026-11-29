@@ -26,7 +26,7 @@ const CONFIG = {
      Kalau src dikosongkan (""), tombol musik otomatis disembunyikan.
      --------------------------------------------------------- */
   music: {
-    src: "./assets/music/dropdeadv3.mp3",
+    src: "./assets/music/dropdeadv3.MP3",
     title: "our song",
     volume: 0.25 // 0 = hening, 1 = paling kencang
   },
