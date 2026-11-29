@@ -446,8 +446,8 @@
         text.textContent = "Hari ini dunia resmi merayakan kamu. Selamat 20 tahun, sayang. Hari ini kamu bebas minta apa aja.";
       } else {
         const days = Math.max(1, Math.floor(msSince / DAY));
-        title.textContent = "21 looks so good on you";
-        text.textContent = `Udah ${days} hari kamu jadi 21 tahun, dan aku masih belum selesai merayakan kamu.`;
+        title.textContent = "20 looks so good on you";
+        text.textContent = `Udah ${days} hari kamu jadi 20 tahun, dan aku masih belum selesai merayakan kamu.`;
       }
       if (target) dateEl.textContent = `${formatDate(target)} ♡`;
     };
