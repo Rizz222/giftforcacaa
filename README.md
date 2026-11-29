@@ -1,6 +1,6 @@
-# A Little World Made for Khansa ♡
+# A Little World Made for caca ♡
 
-Website hadiah ulang tahun ke-21 untuk Khansa. Dibuat dengan HTML, CSS, dan JavaScript biasa: tanpa framework, tanpa npm, tanpa build process.
+Website hadiah ulang tahun ke-21 untuk aacaa. Dibuat dengan HTML, CSS, dan JavaScript biasa: tanpa framework, tanpa npm, tanpa build process.
 
 ## Struktur folder
 
@@ -57,7 +57,7 @@ Foto hero ada di `index.html` (cari komentar *Ganti foto hero di sini*).
 
 ## Upload ke GitHub Pages
 
-1. Buat repository baru di GitHub, misalnya `khansa21`.
+1. Buat repository baru di GitHub, misalnya `caca21`.
 2. Upload semua file project ini (bisa lewat *Add file → Upload files*, atau `git push`).
 3. Buka *Settings → Pages*. Di *Build and deployment*, pilih *Deploy from a branch*,
    branch `main`, folder `/ (root)`, lalu *Save*.
